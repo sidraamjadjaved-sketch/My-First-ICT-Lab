@@ -1,0 +1,5 @@
+MY name is Sidra.
+I am a computer Engineering student.
+I am learning ICT tools and GitHub.
+This is my first ICT lab repository.
+I am practicing git commands in my ICT lab.
